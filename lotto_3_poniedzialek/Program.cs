@@ -46,5 +46,28 @@ for (int i = 0; i < 10; i++)
         Console.WriteLine("Wpisano za mało");
     }
 }
+Console.WriteLine("Zgadywanie tak długo aż zgadniesz");
+liczbawpisywana = -5;
+while (liczbawpisywana != liczbawylosowana)
 
+{
+    Console.WriteLine("Podaj liczbę");
+    liczbawpisywana = int.Parse(Console.ReadLine());
+
+    if (liczbawylosowana == liczbawpisywana)
+    {
+        Console.WriteLine("Udało się");
+        break;
+    }
+
+    if (liczbawpisywana > liczbawylosowana)
+    {
+        Console.WriteLine("Wpisano za dużo");
+    }
+    else
+    {
+        Console.WriteLine("Wpisano za mało");
+    }
+}
+Console.WriteLine("Brawo udało się");
 Console.ReadLine();
